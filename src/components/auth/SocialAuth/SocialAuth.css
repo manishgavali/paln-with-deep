@@ -1,0 +1,71 @@
+/* Social Authentication Styles */
+
+.social-auth {
+  margin-bottom: 1.5rem;
+}
+
+.social-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.social-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background: var(--surface-color);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  width: 100%;
+}
+
+.social-button:hover {
+  background: var(--social-bg-color);
+  border-color: var(--social-color);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.social-button:active {
+  transform: translateY(0);
+}
+
+.social-button svg {
+  color: var(--social-color);
+}
+
+/* SSO Information */
+.sso-info {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 0.5rem;
+}
+
+.sso-text {
+  font-size: 0.75rem;
+  color: #1e40af;
+  margin: 0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .social-button {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+  }
+  
+  .sso-info {
+    padding: 0.5rem;
+  }
+}
